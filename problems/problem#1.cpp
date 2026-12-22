@@ -1,6 +1,8 @@
 #include <iostream>
 using namespace std;
 
+// This program will print the multiplication table from 1 to 10.
+
 void PrintTableHeader()
 {
     cout << "\n\n\t\t\t Multiplication Table From 1 to 10\n\n";
