@@ -39,16 +39,15 @@ void PrintAllDigitsFrequency(int number)
 {
     for (int i = 0; i < 10; i++)
     {
-        cout << endl;
         short digitFrequency = 0;
         digitFrequency = CountDigitFrequency(number, i);
 
         if(digitFrequency > 0)
         {
-            cout << "\nDigit " << i << " Frequency is " << digitFrequency << " Time(S)";
+            cout << "\nDigit " << i << " Frequency is " << digitFrequency << " Time(S)\n";
         }
     }
-    
+    cout << "\n\n";
 }
 
 int main()
