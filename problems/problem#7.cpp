@@ -36,4 +36,6 @@ int main()
     int reversedNumber = ReverseNumber(ReadPositiveNumber("Please enter a positive number: "));
 
     cout << "\nYour reversed number = " << reversedNumber << "\n\n";
+
+    return 0;
 }
