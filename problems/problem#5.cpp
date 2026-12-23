@@ -1,6 +1,7 @@
 #include <iostream>
-
 using namespace std;
+
+// This program will ask the user to enter a number, and then print the reverse order of this number in digits.
 
 int ReadPositiveNumber(string message)
 {
